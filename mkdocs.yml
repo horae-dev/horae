@@ -14,7 +14,7 @@ validation:
 
 theme:
   name: material
-  font: false # no request to Google Fonts: the site loads nothing from a third party
+  font: false # no request to Google Fonts: the site loads nothing from a third party (assets/hit.js only reports page views)
   features:
     - navigation.sections
     - navigation.top
@@ -74,3 +74,7 @@ nav:
       - Plan: PLAN.md
       - Roadmap: ROADMAP.md
       - Estimation: ESTIMATION.md
+
+# Page views, counted without cookies on the author's server (see assets/hit.js).
+extra_javascript:
+  - assets/hit.js
