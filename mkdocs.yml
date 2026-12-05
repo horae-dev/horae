@@ -14,7 +14,7 @@ validation:
 
 theme:
   name: material
-  font: false # no request to Google Fonts: the site loads nothing from a third party
+  font: false # no request to Google Fonts: the site loads nothing from a third party (assets/hit.js only reports page views)
   features:
     - navigation.sections
     - navigation.top
