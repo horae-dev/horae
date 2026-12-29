@@ -15,7 +15,6 @@ Closes #<issue>
 - [ ] All acceptance criteria met and checked above
 - [ ] CI green: the **CI OK** check (lint, types, tests, security scans)
 - [ ] `uv run pre-commit run --all-files` passes locally
-- [ ] Commits carry `Graft-Agent`, `Graft-Model` and `Graft-Task` trailers
 - [ ] Docs and examples updated if behaviour changed
 - [ ] No new undeclared permissions, secrets or LLM calls
 - [ ] Actuals recorded on the issue (attempts, wall-clock, human takeover)
