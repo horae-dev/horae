@@ -274,7 +274,7 @@ variables).
 
 ## Development
 
-Setup, commands, conventions and the definition of done are in [AGENTS.md](AGENTS.md). Provenance trailers are added by `scripts/graft_trailers.py` (pre-commit `prepare-commit-msg`). `graft.yaml` is validated in tests against a vendored schema (`tests/fixtures/graft.v1.schema.json`, from mmornati/graft@3f40dd1).
+Setup, commands, conventions and the definition of done are in [AGENTS.md](AGENTS.md).
 
 ## CI
 

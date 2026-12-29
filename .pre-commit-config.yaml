@@ -1,5 +1,5 @@
 default_stages: [pre-commit]
-default_install_hook_types: [pre-commit, commit-msg]
+default_install_hook_types: [pre-commit]
 repos:
   - repo: https://github.com/gitleaks/gitleaks
     rev: v8.30.1
@@ -22,9 +22,3 @@ repos:
         types_or: [python, pyi]
         require_serial: true
         exclude: ^tools/
-      - id: graft-trailers
-        name: Graft provenance trailers
-        entry: python scripts/graft_trailers.py
-        language: python
-        stages: [commit-msg]
-        always_run: true
